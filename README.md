@@ -63,8 +63,8 @@ Four starting points: a story to play, a tool to think with, a quiet place to co
 ### Interactive studios & design systems
 
 - **[Folio Atelier](https://github.com/seiya058904/Folio-Atelier)** — a personal 3D bookmaking studio: bind, foil-stamp, typeset and turn pages in the browser. [Open →](https://seiya058904.github.io/Folio-Atelier/)
-- **[Matter Theatre](https://github.com/seiya058904/matter-theatre)** — a composable physics show built on Matter.js and PixiJS, with 60 templates, five looks and video export. [Watch →](https://seiya058904.github.io/matter-theatre/)
-- **[UI Design Languages](https://github.com/seiya058904/ui-design-languages)** — five complete design languages shown as live working pages, each shipping `DESIGN.md` and zero-dependency CSS tokens. [Explore →](https://seiya058904.github.io/ui-design-languages/)
+- **[Matter Theatre](https://github.com/seiya058904/matter-theatre)** — a composable physics show built on Matter.js and PixiJS, with 63 templates, five looks and video export. [Watch →](https://seiya058904.github.io/matter-theatre/)
+- **[UI Design Languages](https://github.com/seiya058904/ui-design-languages)** — nine complete design languages shown as live working pages, each shipping `DESIGN.md` and zero-dependency CSS tokens. [Explore →](https://seiya058904.github.io/ui-design-languages/)
 
 ### Games & stories
 
@@ -77,7 +77,7 @@ Four starting points: a story to play, a tool to think with, a quiet place to co
 
 ### Windows tools
 
-- **[DeskCrate](https://github.com/seiya058904/DeskCrate)** — a lean native Windows desktop organizer in pure Rust: real-folder grids, smart capsules and drawer mode in <1 MB. [Download →](https://github.com/seiya058904/DeskCrate/releases/latest)
+- **[DeskCrate](https://github.com/seiya058904/DeskCrate)** — a lean native Windows desktop organizer in pure Rust: real-folder grids, smart capsules and drawer mode in 1.03 MiB. [Download →](https://github.com/seiya058904/DeskCrate/releases/latest)
 - **[Diskly](https://github.com/seiya058904/Diskly)** — a fast, read-only Windows disk analyzer with an interactive offline report and change tracking. [Download →](https://github.com/seiya058904/Diskly/releases/latest)
 - **[Klipu](https://github.com/seiya058904/Klipu)** — a focused, local-first clipboard manager for Windows with CJK search and OCR. [Download →](https://github.com/seiya058904/Klipu/releases/latest)
 - **[MellowMeter](https://github.com/seiya058904/MellowMeter)** — a compact monitor for CPU, memory and network activity. [Download →](https://github.com/seiya058904/MellowMeter/releases/latest)
